@@ -1,0 +1,17 @@
+#@urlBase = http://localhost:8003
+@urlBase = http://172.27.38.66:8003
+
+###PROCESAR ADUDIO>TEXTO>
+POST {{urlBase}}/transcribir
+content-type: application/json
+{
+  "audio_base64": "{{audio_base64}}",
+}
+
+###para testear
+POST {{urlBase}}/testgpu
+content-type: application/json
+
+{
+
+}
