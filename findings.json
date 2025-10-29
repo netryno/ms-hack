@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "path": "/auth/verify-totp",
+    "method": "POST",
+    "parameter": "isLogin",
+    "body": {
+      "userId": "' OR 1=1--",
+      "otp": "' OR 1=1--",
+      "deviceId": "' OR 1=1--",
+      "isLogin": true
+    },
+    "payload": "' OR 1=1--",
+    "strategy": "respect_type",
+    "status_code": 500
+  }
+]
